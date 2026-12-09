@@ -1,4 +1,3 @@
-```markdown
 # Tripify ✈️ - Smart AI Travel Planning & Personalized Itinerary System
 
 Tripify is an AI-powered travel assistant that creates day-wise itineraries, interactive maps, and budget estimates using a local Large Language Model (Llama 3.2 via Ollama) and OpenTripMap geospatial data.
@@ -248,9 +247,3 @@ curl -X 'POST' \
 
 * **`Ollama connection error`**:
 * Run `ollama list` to verify `llama3.2` is installed and ensure the Ollama background daemon is running.
-
-
-
-```
-
-```
