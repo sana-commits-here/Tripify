@@ -71,9 +71,10 @@ ollama run llama3.2
 
 ### 2. Backend Configuration
 
-1. Navigate to the backend directory:
+1. Clone the repository and navigate to the backend directory:
 ```powershell
-cd C:\Users\sanab\Desktop\tripify\backend
+git clone https://github.com/sana-commits-here/Tripify.git
+cd Tripify/backend
 
 ```
 
@@ -124,7 +125,7 @@ python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 
 1. Open a new PowerShell terminal and navigate to the frontend directory:
 ```powershell
-cd C:\Users\sanab\Desktop\tripify\frontend
+cd Tripify/frontend
 
 ```
 
@@ -208,7 +209,7 @@ tripify/
 
 ```powershell
 curl -X 'POST' \
-  '[http://127.0.0.1:8000/api/generate](http://127.0.0.1:8000/api/generate)' \
+  'http://127.0.0.1:8000/api/generate' \
   -H 'Content-Type: application/json' \
   -d '{
     "destination": "Goa",
@@ -224,7 +225,7 @@ curl -X 'POST' \
 
 ```powershell
 curl -X 'POST' \
-  '[http://127.0.0.1:8000/api/modify](http://127.0.0.1:8000/api/modify)' \
+  'http://127.0.0.1:8000/api/modify' \
   -H 'Content-Type: application/json' \
   -d '{
     "trip_id": 1,
